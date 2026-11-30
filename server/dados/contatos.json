@@ -1,0 +1,52 @@
+[
+  {
+    "nome": "Secretaria de Desenvolvimento Econômico e Turismo",
+    "categoria": "Turismo",
+    "fonte_nome": "Prefeitura de Diamantina",
+    "fonte_url": "https://www.diamantina.mg.gov.br/portal/secretarias",
+    "telefone": "(38) 99981-1501",
+    "email": "turismo@diamantina.mg.gov.br",
+    "endereco": "Rua Macau do Meio, 130, Centro",
+    "horario": "8h às 17h",
+    "site": "https://www.visitediamantina.com.br/",
+    "descricao": "Informações sobre atrativos, eventos e serviços turísticos do município."
+  },
+  {
+    "nome": "Secretaria de Cultura e Patrimônio",
+    "categoria": "Cultura",
+    "fonte_nome": "Prefeitura de Diamantina",
+    "fonte_url": "https://www.diamantina.mg.gov.br/portal/faq/",
+    "telefone": "(38) 99948-7833",
+    "email": "cultura@diamantina.mg.gov.br",
+    "descricao": "Orientação sobre o Carnaval e outras ações culturais do município."
+  },
+  {
+    "nome": "Museu do Diamante",
+    "categoria": "Museu",
+    "fonte_nome": "Instituto Brasileiro de Museus (Ibram)",
+    "fonte_url": "https://visite.museus.gov.br/instituicoes/museu-do-diamante-2/",
+    "email": "museudiamante@museus.gov.br",
+    "endereco": "Praça Lobo de Mesquita, 266, Centro",
+    "site": "https://museudodiamante.museus.gov.br/",
+    "descricao": "Informações sobre a visita e a programação da unidade Casa da Chica da Silva."
+  },
+  {
+    "nome": "Parque Estadual do Biribiri",
+    "categoria": "Unidade de conservação",
+    "fonte_nome": "Instituto Estadual de Florestas (IEF-MG)",
+    "fonte_url": "https://www.ief.mg.gov.br/w/parque-estadual-do-biribiri-1",
+    "telefone": "(38) 3532-6698",
+    "email": "parque.biribiri@meioambiente.mg.gov.br",
+    "endereco": "Avenida Geraldo Edson do Nascimento, 600, Cidade Nova",
+    "site": "https://www.ief.mg.gov.br/w/parque-estadual-do-biribiri-1",
+    "descricao": "Consulte a administração sobre visitação, atrativos e acessibilidade."
+  },
+  {
+    "nome": "Parque Estadual do Rio Preto",
+    "categoria": "Unidade de conservação",
+    "fonte_nome": "Instituto Estadual de Florestas (IEF-MG)",
+    "fonte_url": "https://www.ief.mg.gov.br/w/parque-estadual-do-rio-preto",
+    "site": "https://www.ief.mg.gov.br/w/parque-estadual-do-rio-preto",
+    "descricao": "Consulte os canais do IEF para obter as informações de visita ao parque."
+  }
+]

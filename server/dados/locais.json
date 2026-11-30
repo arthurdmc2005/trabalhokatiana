@@ -1,0 +1,220 @@
+[
+  {
+    "nome": "Museu do Diamante — Casa da Chica da Silva",
+    "categoria": "museu",
+    "descricao": "Unidade do Museu do Diamante no centro de Diamantina, com exposições e atividades culturais e educativas.",
+    "fonte_nome": "Instituto Brasileiro de Museus (Ibram)",
+    "fonte_url": "https://visite.museus.gov.br/instituicoes/museu-do-diamante-2/",
+    "endereco": "Praça Lobo de Mesquita, 266",
+    "bairro_distrito": "Centro",
+    "entrada": "Gratuita",
+    "latitude": -18.2465062,
+    "longitude": -43.5967699,
+    "email": "museudiamante@museus.gov.br",
+    "site": "https://museudodiamante.museus.gov.br/",
+    "orgao_gestor": "Instituto Brasileiro de Museus"
+  },
+  {
+    "nome": "Centro Histórico de Diamantina",
+    "categoria": "patrimonio-historico",
+    "descricao": "Conjunto urbano colonial implantado em terreno montanhoso, ligado à história da mineração de diamantes.",
+    "fonte_nome": "UNESCO",
+    "fonte_url": "https://whc.unesco.org/en/list/890/",
+    "tombamento": "Centro Histórico de Diamantina inscrito na Lista do Patrimônio Mundial da UNESCO em 1999."
+  },
+  {
+    "nome": "Casa de Juscelino Kubitschek",
+    "categoria": "museu",
+    "descricao": "Casa da Rua São Francisco onde Juscelino Kubitschek viveu parte da infância e da adolescência.",
+    "fonte_nome": "Instituto Brasileiro de Museus (Ibram)",
+    "fonte_url": "https://cadastro.museus.gov.br/museus/museu-casa-de-juscelino/",
+    "endereco": "Rua São Francisco, Centro",
+    "nivel_acessibilidade": "nao_acessivel",
+    "acessibilidade_info": "O Cadastro Nacional de Museus informa ausência de infraestrutura adaptada para pessoas com mobilidade reduzida."
+  },
+  {
+    "nome": "Mercado Velho — Centro Cultural David Ribeiro",
+    "categoria": "espaco-cultural",
+    "descricao": "Antigo rancho usado no comércio de tropeiros, hoje espaço cultural e de feiras.",
+    "fonte_nome": "Prefeitura de Diamantina",
+    "fonte_url": "https://www.diamantina.mg.gov.br/portal/turismo",
+    "bairro_distrito": "Centro"
+  },
+  {
+    "nome": "Casa da Glória",
+    "categoria": "patrimonio-historico",
+    "descricao": "Dois casarões de épocas distintas ligados por um passadiço. O conjunto abriga o Instituto Casa da Glória da UFMG.",
+    "fonte_nome": "Prefeitura de Diamantina",
+    "fonte_url": "https://www.diamantina.mg.gov.br/portal/turismo",
+    "orgao_gestor": "Universidade Federal de Minas Gerais (UFMG)"
+  },
+  {
+    "nome": "Antiga Estação Ferroviária",
+    "categoria": "patrimonio-historico",
+    "descricao": "Edificação associada ao ramal ferroviário que ligou Diamantina a Corinto e a outras cidades a partir de 1914.",
+    "fonte_nome": "Prefeitura de Diamantina",
+    "fonte_url": "https://www.diamantina.mg.gov.br/portal/turismo"
+  },
+  {
+    "nome": "Capela de Nossa Senhora da Luz",
+    "categoria": "igreja",
+    "descricao": "Capela histórica vinculada a uma promessa da moradora Teresa de Jesus Perpétua Corte Real após o terremoto de Lisboa.",
+    "fonte_nome": "Prefeitura de Diamantina",
+    "fonte_url": "https://www.diamantina.mg.gov.br/portal/turismo"
+  },
+  {
+    "nome": "Rua da Quitanda",
+    "categoria": "praca-rua",
+    "descricao": "Via do Centro Histórico que recebe as apresentações da Vesperata nas sacadas dos casarões.",
+    "fonte_nome": "Prefeitura de Diamantina",
+    "fonte_url": "https://www.diamantina.mg.gov.br/portal/noticias/0/3/5764/calendario-da-vesperata-2026/",
+    "bairro_distrito": "Centro"
+  },
+  {
+    "nome": "Memorial do Tropeiro e do Ferreiro",
+    "categoria": "museu",
+    "descricao": "Museu público municipal que preserva memórias do tropeirismo e da atividade dos ferreiros.",
+    "fonte_nome": "Instituto Brasileiro de Museus (Ibram)",
+    "fonte_url": "https://cadastro.museus.gov.br/museus/museu-publico-municipal-memorial-do-tropeiro-e-do-ferreiro/",
+    "nivel_acessibilidade": "nao_acessivel",
+    "acessibilidade_info": "O Cadastro Nacional de Museus informa ausência de infraestrutura adaptada para pessoas com mobilidade reduzida."
+  },
+  {
+    "nome": "Museu e Casa de Cultura Sempre Viva",
+    "categoria": "museu",
+    "descricao": "Equipamento cultural do município de Datas registrado no Cadastro Nacional de Museus.",
+    "fonte_nome": "Instituto Brasileiro de Museus (Ibram)",
+    "fonte_url": "https://cadastro.museus.gov.br/museus/museu-e-casa-de-cultura-sempre-viva/",
+    "municipio": "Datas",
+    "nivel_acessibilidade": "parcial",
+    "recursos": [
+      "rampa"
+    ],
+    "acessibilidade_info": "O cadastro do Ibram registra rampa para pessoas com mobilidade reduzida."
+  },
+  {
+    "nome": "Museu Regional Casa dos Ottoni",
+    "categoria": "museu",
+    "descricao": "Museu do município do Serro, instalado em um imóvel histórico.",
+    "fonte_nome": "Instituto Brasileiro de Museus (Ibram)",
+    "fonte_url": "https://cadastro.museus.gov.br/museus/museu-regional-casa-dos-ottoni/",
+    "municipio": "Serro",
+    "nivel_acessibilidade": "nao_acessivel",
+    "acessibilidade_info": "O Cadastro Nacional de Museus informa ausência de infraestrutura adaptada para pessoas com mobilidade reduzida."
+  },
+  {
+    "nome": "Parque Estadual do Biribiri",
+    "categoria": "parque-uc",
+    "descricao": "Unidade de conservação da Serra do Espinhaço com campos rupestres, cachoeiras e mirantes.",
+    "fonte_nome": "Instituto Estadual de Florestas (IEF-MG)",
+    "fonte_url": "https://www.ief.mg.gov.br/w/parques-de-minas-gerais-contam-com-cadeiras-adaptadas-para-pessoas-com-mobilidade-reduzida",
+    "latitude": -18.240918,
+    "longitude": -43.603067,
+    "endereco": "Avenida Geraldo Edson do Nascimento, 600",
+    "bairro_distrito": "Cidade Nova",
+    "horario": "Diariamente, das 8h às 17h30",
+    "entrada": "Gratuita",
+    "telefone": "(38) 3532-6698",
+    "email": "parque.biribiri@meioambiente.mg.gov.br",
+    "site": "https://www.ief.mg.gov.br/w/parque-estadual-do-biribiri-1",
+    "orgao_gestor": "Instituto Estadual de Florestas (IEF-MG)",
+    "nivel_acessibilidade": "parcial",
+    "recursos": [
+      "cadeira-adaptada-trilha"
+    ],
+    "acessibilidade_info": "O IEF informa que há cadeira adaptada para pessoas com mobilidade reduzida. Consulte a administração sobre disponibilidade e percursos adequados."
+  },
+  {
+    "nome": "Parque Estadual do Rio Preto",
+    "categoria": "parque-uc",
+    "descricao": "Unidade de conservação com poços, cachoeiras, sítios arqueológicos e trilhas de diferentes dificuldades.",
+    "fonte_nome": "Instituto Estadual de Florestas (IEF-MG)",
+    "fonte_url": "https://www.ief.mg.gov.br/w/parques-de-minas-gerais-contam-com-cadeiras-adaptadas-para-pessoas-com-mobilidade-reduzida",
+    "municipio": "São Gonçalo do Rio Preto",
+    "latitude": -18.00396,
+    "longitude": -43.380806,
+    "site": "https://www.ief.mg.gov.br/w/parque-estadual-do-rio-preto",
+    "orgao_gestor": "Instituto Estadual de Florestas (IEF-MG)",
+    "nivel_acessibilidade": "parcial",
+    "recursos": [
+      "cadeira-adaptada-trilha"
+    ],
+    "acessibilidade_info": "O IEF informa que há cadeira adaptada para pessoas com mobilidade reduzida. Consulte a administração sobre disponibilidade e percursos adequados."
+  },
+  {
+    "nome": "Parque Estadual do Pico do Itambé",
+    "categoria": "parque-uc",
+    "descricao": "Unidade de conservação da Serra do Espinhaço onde está o Pico do Itambé.",
+    "fonte_nome": "Instituto Estadual de Florestas (IEF-MG)",
+    "fonte_url": "https://www.ief.mg.gov.br/w/parques-de-minas-gerais-contam-com-cadeiras-adaptadas-para-pessoas-com-mobilidade-reduzida",
+    "municipio": "Santo Antônio do Itambé",
+    "site": "https://www.ief.mg.gov.br/w/parque-estadual-do-pico-do-itambe-",
+    "orgao_gestor": "Instituto Estadual de Florestas (IEF-MG)",
+    "nivel_acessibilidade": "parcial",
+    "recursos": [
+      "cadeira-adaptada-trilha"
+    ],
+    "acessibilidade_info": "O IEF informa que há cadeira adaptada para pessoas com mobilidade reduzida. Consulte a administração sobre disponibilidade e percursos adequados."
+  },
+  {
+    "nome": "Vila de Biribiri",
+    "categoria": "distrito-povoado",
+    "descricao": "Antiga vila operária ligada à produção têxtil. O acesso passa pela estrada do Parque Estadual do Biribiri.",
+    "fonte_nome": "Instituto Estadual de Florestas (IEF-MG)",
+    "fonte_url": "https://www.ief.mg.gov.br/w/parque-estadual-do-biribiri-1"
+  },
+  {
+    "nome": "Cachoeira da Sentinela",
+    "categoria": "cachoeira",
+    "descricao": "Cachoeira no Parque Estadual do Biribiri, acessada pela estrada interna do parque.",
+    "fonte_nome": "Portal oficial de turismo de Minas Gerais",
+    "fonte_url": "https://www.minasgerais.com.br/coisas-para-fazer/atrativos/cachoeira-da-sentinela",
+    "latitude": -18.1832497,
+    "longitude": -43.6182295
+  },
+  {
+    "nome": "Cachoeira da Toca",
+    "categoria": "cachoeira",
+    "descricao": "Cachoeira da região de Diamantina, com poço e paredões rochosos.",
+    "fonte_nome": "Portal oficial de turismo de Minas Gerais",
+    "fonte_url": "https://www.minasgerais.com.br/coisas-para-fazer/atrativos/cachoeira-da-toca",
+    "latitude": -18.2280146,
+    "longitude": -43.6339346
+  },
+  {
+    "nome": "Cachoeira dos Cristais",
+    "categoria": "cachoeira",
+    "descricao": "Cachoeira do Parque Estadual do Biribiri ligada ao córrego dos Cristais.",
+    "fonte_nome": "Portal oficial de turismo de Minas Gerais",
+    "fonte_url": "https://www.minasgerais.com.br/coisas-para-fazer/atrativos/cachoeira-dos-cristais",
+    "latitude": -18.1574708,
+    "longitude": -43.5992876
+  },
+  {
+    "nome": "Cruzeiro da Serra",
+    "categoria": "mirante-serra",
+    "descricao": "Mirante em Diamantina com vista para a paisagem urbana e a serra.",
+    "fonte_nome": "Portal oficial de turismo de Minas Gerais",
+    "fonte_url": "https://www.minasgerais.com.br/coisas-para-fazer/atrativos/cruzeiro-da-serra",
+    "latitude": -18.2335929,
+    "longitude": -43.5841493
+  },
+  {
+    "nome": "Gruta do Salitre",
+    "categoria": "gruta",
+    "descricao": "Formação rochosa nos arredores de Diamantina, com paredões e abrigos.",
+    "fonte_nome": "Portal oficial de turismo de Minas Gerais",
+    "fonte_url": "https://www.minasgerais.com.br/coisas-para-fazer/atrativos/gruta-do-salitre",
+    "latitude": -18.2781399,
+    "longitude": -43.5364944
+  },
+  {
+    "nome": "Serra dos Cristais",
+    "categoria": "mirante-serra",
+    "descricao": "Formação da Serra do Espinhaço que compõe a paisagem de Diamantina.",
+    "fonte_nome": "Portal oficial de turismo de Minas Gerais",
+    "fonte_url": "https://www.minasgerais.com.br/coisas-para-fazer/atrativos/serra-dos-cristais",
+    "latitude": -18.2447225,
+    "longitude": -43.5974006
+  }
+]

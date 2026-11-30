@@ -1,0 +1,37 @@
+[
+  {
+    "chave": "populacao",
+    "rotulo": "População no Censo 2022",
+    "valor": "47.702 habitantes",
+    "fonte_nome": "IBGE",
+    "fonte_url": "https://www.ibge.gov.br/cidades-e-estados/mg/diamantina.html"
+  },
+  {
+    "chave": "area",
+    "rotulo": "Área territorial (2025)",
+    "valor": "3.891,659 km²",
+    "fonte_nome": "IBGE",
+    "fonte_url": "https://www.ibge.gov.br/cidades-e-estados/mg/diamantina.html"
+  },
+  {
+    "chave": "densidade",
+    "rotulo": "Densidade no Censo 2022",
+    "valor": "12,26 hab./km²",
+    "fonte_nome": "IBGE",
+    "fonte_url": "https://www.ibge.gov.br/cidades-e-estados/mg/diamantina.html"
+  },
+  {
+    "chave": "gentilico",
+    "rotulo": "Gentílico",
+    "valor": "Diamantinense",
+    "fonte_nome": "IBGE",
+    "fonte_url": "https://www.ibge.gov.br/cidades-e-estados/mg/diamantina.html"
+  },
+  {
+    "chave": "patrimonio",
+    "rotulo": "Patrimônio Mundial",
+    "valor": "Centro histórico inscrito em 1999",
+    "fonte_nome": "UNESCO",
+    "fonte_url": "https://whc.unesco.org/en/list/890/"
+  }
+]

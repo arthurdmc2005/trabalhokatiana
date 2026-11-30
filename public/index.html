@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diamantina para Todos — eventos e localidades com informação de acessibilidade</title>
+  <meta name="description" content="Agenda de eventos, pontos turísticos e atrativos naturais de Diamantina e região, com informações de acessibilidade e dados de fontes oficiais.">
+  <meta name="theme-color" content="#1d4a7a">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/vendor/fontes/atkinson/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/componentes.css">
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/css/paginas.css">
+  <script>
+    // Aplica as preferências de acessibilidade antes de desenhar a página (evita "piscar").
+    (function () {
+      try {
+        var p = JSON.parse(localStorage.getItem('dpt:acessibilidade') || '{}');
+        var raiz = document.documentElement;
+        var tema = p.tema || (window.matchMedia('(prefers-contrast: more)').matches ? 'contraste'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro');
+        raiz.dataset.tema = tema;
+        if (p.fonte) raiz.dataset.fonte = p.fonte;
+        if (p.espacamento) raiz.dataset.espacamento = 'amplo';
+        if (p.semAnimacao) raiz.dataset.animacao = 'reduzida';
+        if (p.destacarLinks) raiz.dataset.links = 'destacados';
+        if (p.fonteSimples) raiz.dataset.tipografia = 'simples';
+      } catch (e) { /* preferências indisponíveis: usa o padrão */ }
+    })();
+  </script>
+</head>
+<body>
+  <!-- Atalhos de navegação (padrão eMAG do governo federal): Alt+1, Alt+2, Alt+3, Alt+4 -->
+  <nav class="atalhos" aria-label="Atalhos de navegação">
+    <a href="#conteudo" accesskey="1" data-atalho>Ir para o conteúdo <kbd>1</kbd></a>
+    <a href="#menu-principal" accesskey="2" data-atalho>Ir para o menu <kbd>2</kbd></a>
+    <a href="#busca-geral" accesskey="3" data-atalho>Ir para a busca <kbd>3</kbd></a>
+    <a href="#rodape" accesskey="4" data-atalho>Ir para o rodapé <kbd>4</kbd></a>
+  </nav>
+
+  <div class="barra-acessibilidade">
+    <div class="container barra-acessibilidade__conteudo">
+      <span class="barra-acessibilidade__rotulo">
+        <svg class="icone" aria-hidden="true"><use href="/icones.svg#accessibility"/></svg>
+        Acessibilidade
+      </span>
+      <div class="barra-acessibilidade__acoes" role="group" aria-label="Ajustes rápidos de acessibilidade">
+        <button type="button" class="botao-barra" data-acao="fonte-menor" aria-label="Diminuir o tamanho do texto">A−</button>
+        <button type="button" class="botao-barra" data-acao="fonte-maior" aria-label="Aumentar o tamanho do texto">A+</button>
+        <button type="button" class="botao-barra" data-acao="contraste" aria-pressed="false">
+          <svg class="icone" aria-hidden="true"><use href="/icones.svg#contrast"/></svg>
+          <span>Alto contraste</span>
+        </button>
+        <button type="button" class="botao-barra" data-acao="ouvir" aria-pressed="false">
+          <svg class="icone" aria-hidden="true"><use href="/icones.svg#volume-2"/></svg>
+          <span data-rotulo-ouvir>Ouvir a página</span>
+        </button>
+        <button type="button" class="botao-barra" data-acao="painel" aria-haspopup="dialog">
+          <svg class="icone" aria-hidden="true"><use href="/icones.svg#sliders-horizontal"/></svg>
+          <span>Mais opções</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="cabecalho">
+    <div class="container cabecalho__topo">
+      <a href="/" class="marca" aria-label="Diamantina para Todos — página inicial">
+        <svg class="marca__simbolo" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 3 36 15 20 37 4 15Z" fill="var(--cor-primaria)"/>
+          <path d="M4 15h32M13 15l7-12 7 12-7 22Z" fill="none" stroke="var(--cor-destaque)" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <span class="marca__texto">
+          <span class="marca__nome">Diamantina</span>
+          <span class="marca__lema">para Todos</span>
+        </span>
+      </a>
+
+      <form class="busca-geral" id="form-busca" role="search" action="/busca">
+        <label class="so-leitor" for="busca-geral">Buscar eventos e locais</label>
+        <input type="search" id="busca-geral" name="q" placeholder="Buscar eventos e locais" autocomplete="off" maxlength="100">
+        <button type="submit" aria-label="Buscar">
+          <svg class="icone" aria-hidden="true"><use href="/icones.svg#search"/></svg>
+        </button>
+      </form>
+
+      <div class="cabecalho__conta" id="area-conta"></div>
+
+      <button type="button" class="botao-menu" id="botao-menu" aria-label="Menu" aria-expanded="false" aria-controls="menu-principal">
+        <svg class="icone" aria-hidden="true"><use href="/icones.svg#menu"/></svg>
+        <span>Menu</span>
+      </button>
+    </div>
+
+    <nav class="menu" id="menu-principal" aria-label="Menu principal" tabindex="-1">
+      <ul class="container menu__lista">
+        <li><a href="/" data-nav="inicio">Início</a></li>
+        <li><a href="/eventos" data-nav="eventos">Eventos</a></li>
+        <li><a href="/locais" data-nav="locais">Locais</a></li>
+        <li><a href="/natureza" data-nav="natureza">Natureza</a></li>
+        <li><a href="/mapa" data-nav="mapa">Mapa</a></li>
+        <li><a href="/acessibilidade" data-nav="acessibilidade">Acessibilidade</a></li>
+        <li><a href="/contatos" data-nav="contatos">Contatos úteis</a></li>
+        <li><a href="/sobre" data-nav="sobre">Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="principal" tabindex="-1">
+    <div class="container carregando" role="status">
+      <span class="carregando__giro" aria-hidden="true"></span>
+      Carregando…
+    </div>
+  </main>
+
+  <footer class="rodape" id="rodape" tabindex="-1">
+    <div class="container rodape__grade">
+      <div>
+        <p class="rodape__marca">Diamantina para Todos</p>
+        <p>Plataforma de acessibilidade e informação sobre eventos e localidades de Diamantina e região.</p>
+        <p class="rodape__nota">Projeto acadêmico. As informações são reunidas a partir de fontes oficiais, sempre com o link de origem. Confirme datas e horários com a organização antes de se deslocar.</p>
+      </div>
+      <nav aria-label="Seções">
+        <h2 class="rodape__titulo">Explorar</h2>
+        <ul>
+          <li><a href="/eventos">Agenda de eventos</a></li>
+          <li><a href="/locais">Guia de localidades</a></li>
+          <li><a href="/natureza">Natureza e parques</a></li>
+          <li><a href="/mapa">Mapa interativo</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Participação">
+        <h2 class="rodape__titulo">Participar</h2>
+        <ul>
+          <li><a href="/sugerir-evento">Sugerir um evento</a></li>
+          <li><a href="/relatar-barreira">Relatar uma barreira</a></li>
+          <li><a href="/roteiro">Meu roteiro</a></li>
+          <li><a href="/conta">Minha conta</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Informações">
+        <h2 class="rodape__titulo">Informações</h2>
+        <ul>
+          <li><a href="/acessibilidade">Acessibilidade</a></li>
+          <li><a href="/contatos">Contatos úteis</a></li>
+          <li><a href="/sobre">Sobre o projeto</a></li>
+          <li><a href="/sobre#fontes">Fontes oficiais</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container rodape__base">
+      <p>Temas: acessibilidade, turismo e recursos naturais.</p>
+      <p>Arthur Dias · Dayvid Eduardo · Renan Azevedo</p>
+    </div>
+  </footer>
+
+  <!-- Avisos para leitores de tela e mensagens rápidas -->
+  <div id="anuncio" class="so-leitor" aria-live="polite" aria-atomic="true"></div>
+  <div id="avisos" class="avisos" role="region" aria-label="Avisos"></div>
+
+  <!-- VLibras: tradutor de português para Libras, do governo federal (precisa de internet) -->
+  <div vw class="enabled" hidden>
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+  </div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
